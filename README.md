@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# Wordly - Text Utility Tool
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Wordly** is a simple yet powerful text utility application built with React. It is designed to help you manipulate your text in various ways, such as changing cases, removing extra spaces, and even listening to your text.
 
-## Available Scripts
+## 🚀 Features
+
+* **Convert to UpperCase**: Change your text to all capital letters instantly.
+* **Convert to LowerCase**: Change your text to all small letters instantly.
+* **Clear Text**: Quickly remove all text from the input area.
+* **Speak**: Listen to your text using the built-in speech synthesis feature.
+* **Clear Extra Spaces**: Automatically remove unnecessary spaces from your content.
+* **Copy to Clipboard**: Copy your processed text with a single click.
+* **Dark Mode**: Switch between light and dark themes for a better viewing experience.
+* **Text Summary**: Get real-time updates on word count and character count.
+
+## 🛠️ Built With
+
+* **React 19**
+* **React Router Dom v7**
+* **Bootstrap** (for responsive UI and components like Accordions and Alerts)
+
+## 📥 Getting Started
+
+Follow these steps to set up the project locally:
+
+### Prerequisites
+
+* Ensure you have [Node.js](https://nodejs.org/) installed on your system.
+
+### Installation
+
+1. **Clone the repository**:
+```bash
+git clone https://github.com/anishkhan2310/wordly.git
+
+```
+
+
+2. **Navigate to the project directory**:
+```bash
+cd Wordly
+
+```
+
+
+3. **Install dependencies**:
+```bash
+npm install
+
+```
+
+
+
+### Available Scripts
 
 In the project directory, you can run:
 
-### `npm start`
+* **`npm start`**: Runs the app in development mode. Open [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000) to view it in your browser.
+* **`npm test`**: Launches the test runner in interactive watch mode.
+* **`npm run build`**: Builds the app for production to the `build` folder.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🌟 Support the Project
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+If you find this project helpful or interesting, please consider giving it a **star** ⭐️ on GitHub! It helps more people discover the tool.
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
